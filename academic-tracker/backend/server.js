@@ -53,3 +53,6 @@ app.listen(PORT, () => {
   console.log(`🚀 Server running on http://localhost:${PORT}`);
   console.log(`📍 Environment: ${process.env.NODE_ENV || 'development'}`);
 });
+app.get("/", (req, res) => {
+  res.json({ message: "Academic Tracker API is running 🚀" });
+});
