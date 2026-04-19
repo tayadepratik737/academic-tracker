@@ -1,0 +1,45 @@
+[
+  {
+    "_id": "432ae021-9cd9-4327-a73c-b82ec9636088",
+    "name": "Pratik Desai",
+    "studentId": "ST001",
+    "email": "pratik@student.com",
+    "division": "A",
+    "semester": 6,
+    "course": "Computer Science Engineering",
+    "phone": "9876543210",
+    "address": "Pune, Maharashtra",
+    "isActive": false,
+    "createdAt": "2026-04-19T16:35:34.451Z",
+    "updatedAt": "2026-04-19T16:58:09.362Z"
+  },
+  {
+    "_id": "6e93ccc5-ae8c-4196-a68d-8917d136b72a",
+    "name": "Sneha Sharma",
+    "studentId": "ST002",
+    "email": "sneha@student.com",
+    "division": "A",
+    "semester": 6,
+    "course": "Computer Science Engineering",
+    "phone": "9876543211",
+    "address": "Mumbai, Maharashtra",
+    "isActive": true,
+    "createdAt": "2026-04-19T16:35:34.451Z",
+    "updatedAt": "2026-04-19T16:35:34.451Z"
+  },
+  {
+    "_id": "63686683-13c8-4dac-af34-d39aed3eca8b",
+    "name": "Pratik",
+    "studentId": "wcem2907",
+    "email": "pratiktayade822@gmail.com",
+    "division": "B",
+    "semester": 5,
+    "course": "Computer Science Engineering",
+    "phone": "09623688375",
+    "address": "",
+    "isActive": true,
+    "createdBy": "a1c579c8-ad15-4634-9589-a2cd75f673cf",
+    "createdAt": "2026-04-19T16:57:47.612Z",
+    "updatedAt": "2026-04-19T16:57:47.612Z"
+  }
+]

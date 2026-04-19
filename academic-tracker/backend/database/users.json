@@ -1,0 +1,61 @@
+[
+  {
+    "_id": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "name": "Dr. Sarah Johnson",
+    "email": "teacher@demo.com",
+    "password": "$2a$12$SP.EcYYyRcYKPUcNGw/1JuEZKkyd9w9b8PJmKz48.V7FvftfJ2EZG",
+    "role": "teacher",
+    "isActive": true,
+    "createdAt": "2026-04-19T16:35:33.359Z",
+    "updatedAt": "2026-04-19T16:35:33.360Z"
+  },
+  {
+    "_id": "783c6716-7fec-42cb-958f-bc8f70773679",
+    "name": "Pratik Desai",
+    "email": "pratik@student.com",
+    "password": "$2a$12$cKkJXBBzoMVYyS3o2L.BiOLIpA3.D3Q.9FZz/j2yaOTh/5gYpFTvW",
+    "role": "student",
+    "studentId": "ST001",
+    "division": "A",
+    "semester": 6,
+    "isActive": true,
+    "createdAt": "2026-04-19T16:35:34.448Z",
+    "updatedAt": "2026-04-19T16:35:34.448Z"
+  },
+  {
+    "_id": "749e36d6-ad74-41e2-a090-a5ae1456ddcb",
+    "name": "Sneha Sharma",
+    "email": "sneha@student.com",
+    "password": "$2a$12$Vx3B2le989f4OKbjK1VbheinTAHj2tWWDN2HxfdxRyEfoAZLRXg0y",
+    "role": "student",
+    "studentId": "ST002",
+    "division": "A",
+    "semester": 6,
+    "isActive": true,
+    "createdAt": "2026-04-19T16:35:34.448Z",
+    "updatedAt": "2026-04-19T16:35:34.448Z"
+  },
+  {
+    "_id": "bb9d163c-2063-43b6-be38-b47d4dd523cb",
+    "name": "Pratik",
+    "email": "pratiktayade822@gmail.com",
+    "password": "$2a$12$j7oufMfXr4zfFBX0HfesieasO4W5Txadv4UYyvQLArlJyJUcjBQiO",
+    "role": "student",
+    "studentId": "wcem2907",
+    "division": "B",
+    "semester": 6,
+    "isActive": true,
+    "createdAt": "2026-04-19T16:37:26.101Z",
+    "updatedAt": "2026-04-19T16:37:26.101Z"
+  },
+  {
+    "_id": "a1c579c8-ad15-4634-9589-a2cd75f673cf",
+    "name": "Kshitij",
+    "email": "kshitij@demo.com",
+    "password": "$2a$12$ExQP2aZUPn6AqWhgYhLX6OMQCwkC5SU8TMLg.eFjMHXPzClO/lSzK",
+    "role": "teacher",
+    "isActive": true,
+    "createdAt": "2026-04-19T16:39:08.950Z",
+    "updatedAt": "2026-04-19T16:39:08.950Z"
+  }
+]

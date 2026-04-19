@@ -1,0 +1,32 @@
+[
+  {
+    "_id": "af36e72e-bd43-4a55-82e8-01293ef7b9bd",
+    "name": "Data Structures",
+    "createdAt": "2026-04-19T16:35:34.456Z",
+    "updatedAt": "2026-04-19T16:35:34.456Z"
+  },
+  {
+    "_id": "725e1106-b6dc-4ed6-88af-e5ece546d23e",
+    "name": "Database Management",
+    "createdAt": "2026-04-19T16:35:34.456Z",
+    "updatedAt": "2026-04-19T16:35:34.456Z"
+  },
+  {
+    "_id": "facf590f-9ad3-45f0-b1cc-7849df87ee8d",
+    "name": "Operating Systems",
+    "createdAt": "2026-04-19T16:35:34.456Z",
+    "updatedAt": "2026-04-19T16:35:34.456Z"
+  },
+  {
+    "_id": "cf2ec702-b828-4845-a18c-5d26255309af",
+    "name": "Computer Networks",
+    "createdAt": "2026-04-19T16:35:34.456Z",
+    "updatedAt": "2026-04-19T16:35:34.456Z"
+  },
+  {
+    "_id": "cea63ce1-f934-4625-96a1-3ad9b1a55d90",
+    "name": "Web Development",
+    "createdAt": "2026-04-19T16:35:34.456Z",
+    "updatedAt": "2026-04-19T16:35:34.456Z"
+  }
+]

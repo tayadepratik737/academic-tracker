@@ -1,0 +1,3012 @@
+[
+  {
+    "_id": "fb2488aa-a93b-4953-a614-41a0c607ef74",
+    "studentId": "ST001",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-03-31",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.462Z"
+  },
+  {
+    "_id": "4ca0b0d5-d1a0-4697-8b81-91e8eb90bfe3",
+    "studentId": "ST001",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-01",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.462Z"
+  },
+  {
+    "_id": "e301ef3c-aa34-4ef4-9c98-40a8978887bb",
+    "studentId": "ST001",
+    "subject": "Data Structures",
+    "status": "absent",
+    "date": "2026-04-02",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.462Z"
+  },
+  {
+    "_id": "8f338a43-35a8-4285-a430-04fb3d7d8ca7",
+    "studentId": "ST001",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-03",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.462Z"
+  },
+  {
+    "_id": "d40f42b0-d832-49f7-bee9-3c3dadf32372",
+    "studentId": "ST001",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-04",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.462Z"
+  },
+  {
+    "_id": "2aae8f93-8a48-4a91-ad14-9e0b54c3a2cf",
+    "studentId": "ST001",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-05",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.462Z"
+  },
+  {
+    "_id": "b2cd5112-f5fd-4b4a-8228-be83fa7e1885",
+    "studentId": "ST001",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-06",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.462Z"
+  },
+  {
+    "_id": "1e80a2ca-04b1-4477-8304-7c7136c93260",
+    "studentId": "ST001",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-07",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.462Z"
+  },
+  {
+    "_id": "6878fed9-a2ea-4c66-a642-999463f2e340",
+    "studentId": "ST001",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-08",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.462Z"
+  },
+  {
+    "_id": "8739e4f6-3b40-4733-9302-f825a22cedd7",
+    "studentId": "ST001",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-09",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.462Z"
+  },
+  {
+    "_id": "0f9be26e-826b-42e5-b6b2-cad6af7a9424",
+    "studentId": "ST001",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-10",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.462Z"
+  },
+  {
+    "_id": "ac814be8-cc16-4dbe-bd77-e5d28dd16b31",
+    "studentId": "ST001",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-11",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.462Z"
+  },
+  {
+    "_id": "a34f7720-02a1-49c4-bf72-439b9690287e",
+    "studentId": "ST001",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-12",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.462Z"
+  },
+  {
+    "_id": "e97f8f7a-1c2a-4c39-8dfe-e91f3364f015",
+    "studentId": "ST001",
+    "subject": "Data Structures",
+    "status": "absent",
+    "date": "2026-04-13",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.462Z"
+  },
+  {
+    "_id": "7e236ee1-babe-4ebc-8381-1dc8b73aae1c",
+    "studentId": "ST001",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-14",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.462Z"
+  },
+  {
+    "_id": "305a6ad1-5888-4317-a3af-0315f4dd28a6",
+    "studentId": "ST001",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-15",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.462Z"
+  },
+  {
+    "_id": "9df00443-e9d5-4f9e-98cd-5c6426d72473",
+    "studentId": "ST001",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-16",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.462Z"
+  },
+  {
+    "_id": "a6ca3f7b-3cd1-4869-847a-7c3c9d94a28b",
+    "studentId": "ST001",
+    "subject": "Data Structures",
+    "status": "absent",
+    "date": "2026-04-17",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.462Z"
+  },
+  {
+    "_id": "4f80644a-8567-4b5a-b549-81599158c118",
+    "studentId": "ST001",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-18",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.462Z"
+  },
+  {
+    "_id": "86a2496d-d3b5-4a46-b5b4-34719fd831ab",
+    "studentId": "ST001",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-19",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.462Z"
+  },
+  {
+    "_id": "d381604a-9b57-4096-815c-279e99c97562",
+    "studentId": "ST001",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-20",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.462Z"
+  },
+  {
+    "_id": "11e316f2-befe-481d-bf55-e5d8f77e6cbc",
+    "studentId": "ST001",
+    "subject": "Data Structures",
+    "status": "absent",
+    "date": "2026-04-21",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.462Z"
+  },
+  {
+    "_id": "babe65ed-be3c-4a68-80dc-df2ca3e049d1",
+    "studentId": "ST001",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-22",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.462Z"
+  },
+  {
+    "_id": "64bb8302-e0ba-4787-bbb6-21dab28daa25",
+    "studentId": "ST001",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-23",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.462Z"
+  },
+  {
+    "_id": "ced70879-56f3-40f6-82ee-5234c5a4e6f8",
+    "studentId": "ST001",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-24",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.462Z"
+  },
+  {
+    "_id": "82cb798e-3c04-4800-a941-8d15f083f44a",
+    "studentId": "ST001",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-25",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.462Z"
+  },
+  {
+    "_id": "7158ea79-abd1-488d-9057-9c3d7d974647",
+    "studentId": "ST001",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-26",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.462Z"
+  },
+  {
+    "_id": "4a9af199-de63-4743-823d-7079ac64c94c",
+    "studentId": "ST001",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-27",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.462Z"
+  },
+  {
+    "_id": "adcd436f-3456-4495-a0d4-1274d4bec3f5",
+    "studentId": "ST001",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-28",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.462Z"
+  },
+  {
+    "_id": "4f6cf5ae-dcb2-4ac8-8519-f53a84c59c93",
+    "studentId": "ST001",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-29",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.462Z"
+  },
+  {
+    "_id": "c4f430d6-0612-47d7-9dcb-607636553f96",
+    "studentId": "ST001",
+    "subject": "Database Management",
+    "status": "present",
+    "date": "2026-03-31",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.462Z"
+  },
+  {
+    "_id": "c4ba0900-99ae-405b-85ef-8936b3514280",
+    "studentId": "ST001",
+    "subject": "Database Management",
+    "status": "absent",
+    "date": "2026-04-01",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.462Z"
+  },
+  {
+    "_id": "96fbb5f5-1d7b-4976-85de-db26f4e0b7a1",
+    "studentId": "ST001",
+    "subject": "Database Management",
+    "status": "absent",
+    "date": "2026-04-02",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.462Z"
+  },
+  {
+    "_id": "92b5942e-d30f-414d-b5b6-d9221e01779a",
+    "studentId": "ST001",
+    "subject": "Database Management",
+    "status": "present",
+    "date": "2026-04-03",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.462Z"
+  },
+  {
+    "_id": "9c4423b5-d735-41aa-96ba-cac4f96affda",
+    "studentId": "ST001",
+    "subject": "Database Management",
+    "status": "present",
+    "date": "2026-04-04",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.462Z"
+  },
+  {
+    "_id": "bd1f8055-4a36-4b58-9b9f-1f6720bbe140",
+    "studentId": "ST001",
+    "subject": "Database Management",
+    "status": "absent",
+    "date": "2026-04-05",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.462Z"
+  },
+  {
+    "_id": "593af444-9d8d-4515-9b66-b88dd33976fa",
+    "studentId": "ST001",
+    "subject": "Database Management",
+    "status": "absent",
+    "date": "2026-04-06",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.462Z"
+  },
+  {
+    "_id": "af0981f5-6c4d-4ddf-8285-5edf5d6969b2",
+    "studentId": "ST001",
+    "subject": "Database Management",
+    "status": "present",
+    "date": "2026-04-07",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.462Z"
+  },
+  {
+    "_id": "a2c98718-0c94-4c6d-927d-ebb24eab7874",
+    "studentId": "ST001",
+    "subject": "Database Management",
+    "status": "present",
+    "date": "2026-04-08",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.462Z"
+  },
+  {
+    "_id": "5e5c2890-f465-4674-99fb-f219f2d091bc",
+    "studentId": "ST001",
+    "subject": "Database Management",
+    "status": "present",
+    "date": "2026-04-09",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.462Z"
+  },
+  {
+    "_id": "f341e7f2-44ed-4d01-a6c9-9af8a55aaf5c",
+    "studentId": "ST001",
+    "subject": "Database Management",
+    "status": "present",
+    "date": "2026-04-10",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.462Z"
+  },
+  {
+    "_id": "21118cb5-3274-4dae-9e8b-d66e90cbae96",
+    "studentId": "ST001",
+    "subject": "Database Management",
+    "status": "present",
+    "date": "2026-04-11",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.462Z"
+  },
+  {
+    "_id": "47305e1b-ebb1-4bf1-8192-61aa1c6e9fba",
+    "studentId": "ST001",
+    "subject": "Database Management",
+    "status": "absent",
+    "date": "2026-04-12",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.462Z"
+  },
+  {
+    "_id": "35d830b9-9acd-47d4-abed-0c9a90af9f1f",
+    "studentId": "ST001",
+    "subject": "Database Management",
+    "status": "present",
+    "date": "2026-04-13",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.462Z"
+  },
+  {
+    "_id": "7c5ec19b-eb48-432a-900a-6327ba1310eb",
+    "studentId": "ST001",
+    "subject": "Database Management",
+    "status": "present",
+    "date": "2026-04-14",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.462Z"
+  },
+  {
+    "_id": "5df1bfe4-8e6c-4a4c-9aaf-b6240ec9513b",
+    "studentId": "ST001",
+    "subject": "Database Management",
+    "status": "present",
+    "date": "2026-04-15",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.462Z"
+  },
+  {
+    "_id": "fc4f5701-8524-44b4-b2df-4eed60f979c8",
+    "studentId": "ST001",
+    "subject": "Database Management",
+    "status": "absent",
+    "date": "2026-04-16",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.462Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "8e2fdbfa-2d6a-4d89-8e1b-a740fdf14970",
+    "studentId": "ST001",
+    "subject": "Database Management",
+    "status": "absent",
+    "date": "2026-04-17",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "ca4420f8-1b86-4840-88ec-22a65fb442eb",
+    "studentId": "ST001",
+    "subject": "Database Management",
+    "status": "present",
+    "date": "2026-04-18",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "348a7872-303b-4ce5-b334-21c2cfb3b9a1",
+    "studentId": "ST001",
+    "subject": "Database Management",
+    "status": "present",
+    "date": "2026-04-19",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "847bfe94-899d-4b98-a646-676a78201083",
+    "studentId": "ST001",
+    "subject": "Database Management",
+    "status": "present",
+    "date": "2026-04-20",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "e5041fae-c32c-4246-824f-239b2bddf698",
+    "studentId": "ST001",
+    "subject": "Database Management",
+    "status": "present",
+    "date": "2026-04-21",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "69fc260b-8659-4696-a2eb-40daa8cb8758",
+    "studentId": "ST001",
+    "subject": "Database Management",
+    "status": "present",
+    "date": "2026-04-22",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "b48a48e7-4f00-4bac-a7ad-9b67138cbe63",
+    "studentId": "ST001",
+    "subject": "Database Management",
+    "status": "present",
+    "date": "2026-04-23",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "1323b4bd-5757-4592-ad29-7b615b93cf57",
+    "studentId": "ST001",
+    "subject": "Database Management",
+    "status": "present",
+    "date": "2026-04-24",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "95904d7d-1b1b-4d12-8725-0b3f7187f500",
+    "studentId": "ST001",
+    "subject": "Database Management",
+    "status": "present",
+    "date": "2026-04-25",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "ec9aeaa8-96b5-4cad-bd6c-beaaf628eb29",
+    "studentId": "ST001",
+    "subject": "Database Management",
+    "status": "present",
+    "date": "2026-04-26",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "13cdd12e-856e-4ac6-9243-86e83f55b418",
+    "studentId": "ST001",
+    "subject": "Database Management",
+    "status": "present",
+    "date": "2026-04-27",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "73d8b6d2-e087-420f-a7d8-5c728f2d9075",
+    "studentId": "ST001",
+    "subject": "Database Management",
+    "status": "absent",
+    "date": "2026-04-28",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "d74cd3d8-6bcb-429b-9ec1-61ce5bf091bb",
+    "studentId": "ST001",
+    "subject": "Database Management",
+    "status": "absent",
+    "date": "2026-04-29",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "57b5a1d3-7adb-4991-a702-337165a668f4",
+    "studentId": "ST001",
+    "subject": "Operating Systems",
+    "status": "absent",
+    "date": "2026-03-31",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "e7e8678e-d33d-4c24-90d3-2d8bc6c440aa",
+    "studentId": "ST001",
+    "subject": "Operating Systems",
+    "status": "absent",
+    "date": "2026-04-01",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "1bb74252-c8a7-43fa-88d4-1dfb13b15fa8",
+    "studentId": "ST001",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-02",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "0f7eef21-9810-4c82-bab1-6d96a372a98d",
+    "studentId": "ST001",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-03",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "a740261f-1bde-469c-ba82-15041e0eb3f5",
+    "studentId": "ST001",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-04",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "0050bb90-6937-4b60-905a-a892f07197f6",
+    "studentId": "ST001",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-05",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "ee109113-c407-414f-912b-e5fa24c397ca",
+    "studentId": "ST001",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-06",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "3027e94f-2304-45cc-893d-9662a4633426",
+    "studentId": "ST001",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-07",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "723e0553-b217-417e-8918-c116498f14c9",
+    "studentId": "ST001",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-08",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "30e8dd5a-bb78-47cf-bcfd-6ed9b8e67e88",
+    "studentId": "ST001",
+    "subject": "Operating Systems",
+    "status": "absent",
+    "date": "2026-04-09",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "73fd43c3-2286-4660-abb1-0ecefd7c1a67",
+    "studentId": "ST001",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-10",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "2895e621-9027-4b06-af04-1952f15890f3",
+    "studentId": "ST001",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-11",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "66e3e261-2332-4b78-9603-51e5adb79632",
+    "studentId": "ST001",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-12",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "cee50759-55fe-4f1c-9141-b183bbbbbf98",
+    "studentId": "ST001",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-13",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "b4f95b8f-aef8-4961-88c5-4d3e32b6792b",
+    "studentId": "ST001",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-14",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "8cd9e3c7-c147-4351-8eba-1e8e50b77d30",
+    "studentId": "ST001",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-15",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "bd8b903c-4fdf-49b9-9a17-be31f8338bdd",
+    "studentId": "ST001",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-16",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "2be87f4f-872b-4ae2-bbb3-bdd27bc43439",
+    "studentId": "ST001",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-17",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "3e4281c5-142d-4093-a90a-9bb89f5d186e",
+    "studentId": "ST001",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-18",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "d9de9df2-2439-4168-9878-bc3c424fddd4",
+    "studentId": "ST001",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-19",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "5ec7afba-0f35-4443-9fa5-b0f785af387d",
+    "studentId": "ST001",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-20",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "f25f7738-b877-437c-a9a7-f54c3bd525e0",
+    "studentId": "ST001",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-21",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "6bab6037-5f48-45ae-a927-dc09a7a02057",
+    "studentId": "ST001",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-22",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "334a9472-aeb7-4339-9f1d-21bde0f91281",
+    "studentId": "ST001",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-23",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "22dfd14d-8520-4ad0-a955-a2a6263fefae",
+    "studentId": "ST001",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-24",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "4f7f98a0-f1cf-4fd0-a42d-80799543dc1c",
+    "studentId": "ST001",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-25",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "37853d4e-306f-4f29-97c9-15b4d8e17a38",
+    "studentId": "ST001",
+    "subject": "Operating Systems",
+    "status": "absent",
+    "date": "2026-04-26",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "fc219d6f-df16-490d-9802-ead5b2148b0a",
+    "studentId": "ST001",
+    "subject": "Operating Systems",
+    "status": "absent",
+    "date": "2026-04-27",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "622b36bf-6174-416e-91ed-d96b79ec7954",
+    "studentId": "ST001",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-28",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "1b474726-8bfc-4423-80fa-489a8abbc1de",
+    "studentId": "ST001",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-29",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "cc3a8466-e25e-4108-9213-58be20550f15",
+    "studentId": "ST001",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-03-31",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "497a4c5b-d464-417f-a7ca-866a70c414dc",
+    "studentId": "ST001",
+    "subject": "Computer Networks",
+    "status": "absent",
+    "date": "2026-04-01",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "3f7f205e-78fc-4c9f-a887-0285832593c0",
+    "studentId": "ST001",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-02",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "c726df44-d24b-427f-9025-fac926ce5f4d",
+    "studentId": "ST001",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-03",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "ec3c4fd8-e2c3-49ea-b4fe-e42e54f8c6da",
+    "studentId": "ST001",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-04",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "efcba2d3-66e0-4f14-a400-755e0df52f5c",
+    "studentId": "ST001",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-05",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "f856dfd1-9d21-446f-b8d2-0df51479ee65",
+    "studentId": "ST001",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-06",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "37c3f4ea-aaed-460e-b2d5-3fd1d1b930f5",
+    "studentId": "ST001",
+    "subject": "Computer Networks",
+    "status": "absent",
+    "date": "2026-04-07",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "f0ad69ad-112c-4362-92c6-dad98a7ac0f0",
+    "studentId": "ST001",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-08",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "a44b3516-5958-4155-af0b-284a26965669",
+    "studentId": "ST001",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-09",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "7772b71e-119c-4b9d-9ca7-565e5039ce10",
+    "studentId": "ST001",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-10",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "f413a76c-daac-4f88-9788-34934cd94fcb",
+    "studentId": "ST001",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-11",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "09c17caf-4f84-4330-8127-76ae77003742",
+    "studentId": "ST001",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-12",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "601062f0-3527-4407-a7c8-9f86fc718891",
+    "studentId": "ST001",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-13",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "0433efe1-fc8b-4840-86e4-a65ce6ef8459",
+    "studentId": "ST001",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-14",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "5bd00adc-ac16-4cd3-afb7-28d8571f4930",
+    "studentId": "ST001",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-15",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "611586bb-cb4d-4fa0-b0c9-f4475dbea2bb",
+    "studentId": "ST001",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-16",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "d2f8333a-deef-4510-aedd-2d5a9098aa04",
+    "studentId": "ST001",
+    "subject": "Computer Networks",
+    "status": "absent",
+    "date": "2026-04-17",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "b01955bf-e60f-4ee9-875e-4b836d57b28b",
+    "studentId": "ST001",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-18",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "b33252bf-e200-49a6-ab8c-ede036f1cc62",
+    "studentId": "ST001",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-19",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "d4a889e0-8b78-4879-9a81-ef0a16b1794c",
+    "studentId": "ST001",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-20",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "adf4a116-015c-4cd5-9681-93dae49efae2",
+    "studentId": "ST001",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-21",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "3d1ddf81-02d4-4faf-9449-fc5091154819",
+    "studentId": "ST001",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-22",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "d1e802e5-2084-49e6-bba5-f7c4f14815dd",
+    "studentId": "ST001",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-23",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "e4b6637b-b561-416e-829e-6da276b9fb80",
+    "studentId": "ST001",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-24",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "fba46b25-34dc-41fd-ac65-a9ddd6e92444",
+    "studentId": "ST001",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-25",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "9e4fad4e-529a-4706-84ed-187bafc83ef0",
+    "studentId": "ST001",
+    "subject": "Computer Networks",
+    "status": "absent",
+    "date": "2026-04-26",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "6a8bec4f-8dda-4018-bbbf-6249dfb92a09",
+    "studentId": "ST001",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-27",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "2e3871ad-dd6d-44cb-bec1-121d7c71f6ef",
+    "studentId": "ST001",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-28",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "40d308de-a9f2-4bfb-b56b-ce3f2b3f6884",
+    "studentId": "ST001",
+    "subject": "Computer Networks",
+    "status": "absent",
+    "date": "2026-04-29",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "a335d3fe-c908-47ee-bc84-dc50273fb8ae",
+    "studentId": "ST001",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-03-31",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "27a56883-3743-4d68-bb06-d4c17bcd98bf",
+    "studentId": "ST001",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-01",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "a807109e-ba20-4860-80d5-cbf979e86e74",
+    "studentId": "ST001",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-02",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "84b5356c-a20b-4cbf-8b11-be007fb75caa",
+    "studentId": "ST001",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-03",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "bbdff9b0-af6b-4507-a716-80e0f2ae4d88",
+    "studentId": "ST001",
+    "subject": "Web Development",
+    "status": "absent",
+    "date": "2026-04-04",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "798f7a88-8c74-499e-aba0-c15f5088a97b",
+    "studentId": "ST001",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-05",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "5f9d8e48-740a-4d3f-9e59-5f7357f7a547",
+    "studentId": "ST001",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-06",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "d464aa7b-bc26-4c03-877b-7b3d80aa5129",
+    "studentId": "ST001",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-07",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "d7ba4c27-6e35-422e-b94e-8d4014664a1e",
+    "studentId": "ST001",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-08",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "0fb62b70-edd8-42e9-886c-b2a7afd8b6c5",
+    "studentId": "ST001",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-09",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "c68178e2-8fbe-442f-a7cc-91f9983b455f",
+    "studentId": "ST001",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-10",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "a8ca9d9b-1bb4-485a-a493-245018350c26",
+    "studentId": "ST001",
+    "subject": "Web Development",
+    "status": "absent",
+    "date": "2026-04-11",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "6a3b5b80-4d45-4857-825b-a1d9f528ec46",
+    "studentId": "ST001",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-12",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "762c794f-b3c9-475e-bb78-910ed1c9c32c",
+    "studentId": "ST001",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-13",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "4bec0bd0-14d2-48cf-9625-32ed2ddd9d34",
+    "studentId": "ST001",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-14",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "6be83b1c-8f54-4ad0-8269-f8fbabd85484",
+    "studentId": "ST001",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-15",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "64bfdf35-81ec-46e2-8bbb-589025007d0d",
+    "studentId": "ST001",
+    "subject": "Web Development",
+    "status": "absent",
+    "date": "2026-04-16",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "cfa68e08-dd8d-44f6-966d-6449ad755e86",
+    "studentId": "ST001",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-17",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "e85ef0b3-19a8-4802-8cc3-31b1bae9bd40",
+    "studentId": "ST001",
+    "subject": "Web Development",
+    "status": "absent",
+    "date": "2026-04-18",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "7fadd185-8c95-46e5-baa3-8a348fc3d966",
+    "studentId": "ST001",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-19",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "3668988c-4d85-4b9d-9044-a42e459586b4",
+    "studentId": "ST001",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-20",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "d2f94a53-f2e4-45da-9c47-d05eaaeaa06a",
+    "studentId": "ST001",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-21",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "f994975b-4c5f-4ccd-b9fa-4354ad16f045",
+    "studentId": "ST001",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-22",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "a617e871-402c-4446-8bc9-aa42fdcb035f",
+    "studentId": "ST001",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-23",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "b45dbcad-4bed-49c1-aab8-e3aa4ccaeec9",
+    "studentId": "ST001",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-24",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "7c4606bf-e9b1-4301-abce-1ad4693135a5",
+    "studentId": "ST001",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-25",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "024a9c91-2fa5-4d74-9743-8b1f096c6193",
+    "studentId": "ST001",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-26",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "58b799bc-b121-43bf-8034-50499847e924",
+    "studentId": "ST001",
+    "subject": "Web Development",
+    "status": "absent",
+    "date": "2026-04-27",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "95f3cb58-d917-41d5-9c67-da5e82228a7b",
+    "studentId": "ST001",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-28",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "90efe443-ca64-49fa-aaca-fb386fc0f6e6",
+    "studentId": "ST001",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-29",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "7337cbda-58ff-41b4-97bc-bf7c5cec0e70",
+    "studentId": "ST002",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-03-31",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "5343ae28-f122-4d12-aad0-c4d15b6368ed",
+    "studentId": "ST002",
+    "subject": "Data Structures",
+    "status": "absent",
+    "date": "2026-04-01",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "414cec4e-6a66-4beb-a0d7-c113bd605488",
+    "studentId": "ST002",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-02",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "0562d57f-6c62-4de3-941f-2ff187b75c59",
+    "studentId": "ST002",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-03",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "c8b176cf-5f87-4ed0-a60b-f92090b72297",
+    "studentId": "ST002",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-04",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "28f8ccd1-948a-48ba-a29c-c90e6e7537ab",
+    "studentId": "ST002",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-05",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "0f14deea-7f94-457d-977f-bdb92983ecb2",
+    "studentId": "ST002",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-06",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "2f544525-f081-472b-ae4f-e7e0840123d8",
+    "studentId": "ST002",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-07",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "c47c944b-3655-4940-8daa-eea23ce20869",
+    "studentId": "ST002",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-08",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "7127b062-db1c-4b06-a2e3-73b66de1a3f1",
+    "studentId": "ST002",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-09",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "a8374fc3-0cd0-47b8-b4ee-864f012fef7b",
+    "studentId": "ST002",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-10",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "d6e5ce20-e8e6-4e71-bf79-0cb11b564422",
+    "studentId": "ST002",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-11",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "6baf6831-8c74-41e8-9bec-0161532b5717",
+    "studentId": "ST002",
+    "subject": "Data Structures",
+    "status": "absent",
+    "date": "2026-04-12",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "38c8c72e-588c-499a-8d1a-1d61730c5646",
+    "studentId": "ST002",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-13",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "cd6399bd-bc78-4bd0-a60c-a9eb1be0493c",
+    "studentId": "ST002",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-14",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "b27a1549-f261-4d9c-bc37-c003dfce42df",
+    "studentId": "ST002",
+    "subject": "Data Structures",
+    "status": "absent",
+    "date": "2026-04-15",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "be96144b-30ac-4c9f-ae35-b762525dc5db",
+    "studentId": "ST002",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-16",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "17c2eba0-a951-4cd0-a8c8-8f9ac46c76dc",
+    "studentId": "ST002",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-17",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "b1e6e24e-66f6-4144-9714-3e8e1473ad6d",
+    "studentId": "ST002",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-18",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "78350347-fb8d-4a7d-a54e-a949a480d1a2",
+    "studentId": "ST002",
+    "subject": "Data Structures",
+    "status": "absent",
+    "date": "2026-04-19",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "c0e59fcd-adac-4141-b9d1-2754766bdc01",
+    "studentId": "ST002",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-20",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "00aadfd1-c97b-434e-b396-1e029e9d100c",
+    "studentId": "ST002",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-21",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "3d1c4498-c130-4915-9909-25bb21dec34c",
+    "studentId": "ST002",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-22",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "ae090021-9101-4447-83b4-e1128fa7b70b",
+    "studentId": "ST002",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-23",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "958d4aa5-fa65-491d-b710-add5a4c29c7c",
+    "studentId": "ST002",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-24",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "ac1a39ab-92ee-41eb-b1b2-b83cd34a6ac3",
+    "studentId": "ST002",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-25",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "6414354e-0644-4b6a-a235-88fedd87379f",
+    "studentId": "ST002",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-26",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "0b87542f-5c4f-4858-8812-84716c84f330",
+    "studentId": "ST002",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-27",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "794c1e64-c174-4401-a984-d9aa3bc79a81",
+    "studentId": "ST002",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-28",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "809b648c-b1e0-4404-ab89-3906533f9cda",
+    "studentId": "ST002",
+    "subject": "Data Structures",
+    "status": "present",
+    "date": "2026-04-29",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "eb2e0367-58ba-44b2-8a28-6987f3e068dd",
+    "studentId": "ST002",
+    "subject": "Database Management",
+    "status": "present",
+    "date": "2026-03-31",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "2ccadbbc-05f5-4a2c-80eb-5d894c5e40ce",
+    "studentId": "ST002",
+    "subject": "Database Management",
+    "status": "present",
+    "date": "2026-04-01",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "229027e2-c713-40c3-b095-666958d31b4e",
+    "studentId": "ST002",
+    "subject": "Database Management",
+    "status": "present",
+    "date": "2026-04-02",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "125a42e3-b8b4-4587-a7ce-3f7b64d7791c",
+    "studentId": "ST002",
+    "subject": "Database Management",
+    "status": "present",
+    "date": "2026-04-03",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "9f6fc7f7-3764-4cad-96eb-16aaf3a6b6a1",
+    "studentId": "ST002",
+    "subject": "Database Management",
+    "status": "present",
+    "date": "2026-04-04",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "65183620-97e4-4879-8a42-dac17b038c44",
+    "studentId": "ST002",
+    "subject": "Database Management",
+    "status": "absent",
+    "date": "2026-04-05",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "668b246c-c82d-483d-9382-4efb5c560207",
+    "studentId": "ST002",
+    "subject": "Database Management",
+    "status": "present",
+    "date": "2026-04-06",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "ac4ccf23-6a41-4e07-ae87-9326aceeb139",
+    "studentId": "ST002",
+    "subject": "Database Management",
+    "status": "absent",
+    "date": "2026-04-07",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "bd5f3850-a03f-42d5-8687-7124deb0b285",
+    "studentId": "ST002",
+    "subject": "Database Management",
+    "status": "present",
+    "date": "2026-04-08",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "826f2557-97d0-479d-baf0-1a70636f4935",
+    "studentId": "ST002",
+    "subject": "Database Management",
+    "status": "present",
+    "date": "2026-04-09",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "5adfa3b7-f572-4881-a867-2ad2b5ab0a73",
+    "studentId": "ST002",
+    "subject": "Database Management",
+    "status": "absent",
+    "date": "2026-04-10",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "250d2714-efdb-458b-966a-62a2f913fef9",
+    "studentId": "ST002",
+    "subject": "Database Management",
+    "status": "present",
+    "date": "2026-04-11",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "39c0a0ee-6990-4725-9618-73b2344bae85",
+    "studentId": "ST002",
+    "subject": "Database Management",
+    "status": "present",
+    "date": "2026-04-12",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "9f40372a-ded8-4632-838b-5d6ff7430896",
+    "studentId": "ST002",
+    "subject": "Database Management",
+    "status": "present",
+    "date": "2026-04-13",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "8a0d2228-b39f-4ef6-b09d-7422f346636e",
+    "studentId": "ST002",
+    "subject": "Database Management",
+    "status": "present",
+    "date": "2026-04-14",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "452230dc-eec0-4665-88b1-d64348504e80",
+    "studentId": "ST002",
+    "subject": "Database Management",
+    "status": "present",
+    "date": "2026-04-15",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "6dc8e709-e23f-4049-ad7e-ee2908bdc425",
+    "studentId": "ST002",
+    "subject": "Database Management",
+    "status": "present",
+    "date": "2026-04-16",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "d45dde5f-449c-48d5-a3ff-d5a30f62eb7b",
+    "studentId": "ST002",
+    "subject": "Database Management",
+    "status": "present",
+    "date": "2026-04-17",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "cbd3227d-ddaa-4005-9b75-da351cea1da0",
+    "studentId": "ST002",
+    "subject": "Database Management",
+    "status": "present",
+    "date": "2026-04-18",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "9045b86f-1771-49c8-a65d-2949c4a3c924",
+    "studentId": "ST002",
+    "subject": "Database Management",
+    "status": "absent",
+    "date": "2026-04-19",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "3fd6e77e-1f47-49a3-b1a9-caccac24058b",
+    "studentId": "ST002",
+    "subject": "Database Management",
+    "status": "present",
+    "date": "2026-04-20",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "21d1d233-e931-4073-96dc-ffba01421d67",
+    "studentId": "ST002",
+    "subject": "Database Management",
+    "status": "present",
+    "date": "2026-04-21",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "f86ee1de-a464-4c6c-b33a-08174ff796e2",
+    "studentId": "ST002",
+    "subject": "Database Management",
+    "status": "present",
+    "date": "2026-04-22",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "0f769a2d-b8e7-4ca0-bc05-8f717da94b7a",
+    "studentId": "ST002",
+    "subject": "Database Management",
+    "status": "present",
+    "date": "2026-04-23",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "5149d456-4f1b-4728-b49b-c5cbc24ffddf",
+    "studentId": "ST002",
+    "subject": "Database Management",
+    "status": "absent",
+    "date": "2026-04-24",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "0f366bda-05f8-4b63-8846-b6355a0a3c1d",
+    "studentId": "ST002",
+    "subject": "Database Management",
+    "status": "present",
+    "date": "2026-04-25",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "47648912-d78f-4955-963b-0715975bc5b6",
+    "studentId": "ST002",
+    "subject": "Database Management",
+    "status": "present",
+    "date": "2026-04-26",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "3f65d06d-3271-4c91-9b46-8971224dda24",
+    "studentId": "ST002",
+    "subject": "Database Management",
+    "status": "absent",
+    "date": "2026-04-27",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "3d97d82b-3127-4f57-8139-c229074ff3ba",
+    "studentId": "ST002",
+    "subject": "Database Management",
+    "status": "present",
+    "date": "2026-04-28",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "6345e7fe-65a2-49ef-b483-4edc22cd3eaf",
+    "studentId": "ST002",
+    "subject": "Database Management",
+    "status": "present",
+    "date": "2026-04-29",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "77e6031d-3bc0-4e61-a4de-8458dbd654dd",
+    "studentId": "ST002",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-03-31",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "69630dd4-8cd3-4ee4-bbb0-cdd5ec0110fc",
+    "studentId": "ST002",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-01",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "5af90c22-7a91-475d-8bb6-e5a76b76b276",
+    "studentId": "ST002",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-02",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "11192f14-07a3-4f1e-a1a1-f1958abf588f",
+    "studentId": "ST002",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-03",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "2bb20994-2c4b-4316-9164-d533dae46d04",
+    "studentId": "ST002",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-04",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.463Z",
+    "updatedAt": "2026-04-19T16:35:34.463Z"
+  },
+  {
+    "_id": "73b2de9a-dfc3-4613-bc20-632a26edf016",
+    "studentId": "ST002",
+    "subject": "Operating Systems",
+    "status": "absent",
+    "date": "2026-04-05",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "e45c5e41-d225-4870-8104-d31c03735c6d",
+    "studentId": "ST002",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-06",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "520174cd-c23f-48c3-9d84-610dd67bd04f",
+    "studentId": "ST002",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-07",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "6ffb24c6-ad4e-435a-b161-845cba259d08",
+    "studentId": "ST002",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-08",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "b16545a7-c8ba-4465-a671-b6cd0bea6705",
+    "studentId": "ST002",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-09",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "687771d8-727b-4513-8379-69e7a8883dc9",
+    "studentId": "ST002",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-10",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "3e101e18-34a3-469f-bcdf-ddc82b634f91",
+    "studentId": "ST002",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-11",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "ad2d68e5-1e0b-42d6-83bf-b28b125e04f1",
+    "studentId": "ST002",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-12",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "6fd7c704-d9c9-4bdd-bd4b-b219bc7ff40a",
+    "studentId": "ST002",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-13",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "79c31b37-439f-4ad0-ae36-3a5479591a48",
+    "studentId": "ST002",
+    "subject": "Operating Systems",
+    "status": "absent",
+    "date": "2026-04-14",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "76152611-a0fb-44cb-8c96-026f5f0768a9",
+    "studentId": "ST002",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-15",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "2471d031-3f04-43f7-93ef-5caca43473af",
+    "studentId": "ST002",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-16",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "33ed75da-2ca9-44be-88c9-a260d4b767da",
+    "studentId": "ST002",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-17",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "b421d9d0-d6f4-4fdf-8340-de693cfe549b",
+    "studentId": "ST002",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-18",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "bc4141cf-593e-4905-9848-7d637918f0f2",
+    "studentId": "ST002",
+    "subject": "Operating Systems",
+    "status": "absent",
+    "date": "2026-04-19",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "d8779626-8c87-4312-803f-366a0b72ab9b",
+    "studentId": "ST002",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-20",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "58f37da7-0c14-4efc-8907-be8846a09bc1",
+    "studentId": "ST002",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-21",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "0222ad81-9b17-476b-887e-1e0e96ed6763",
+    "studentId": "ST002",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-22",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "67798488-b982-4a65-9c1d-ec48ac00f64b",
+    "studentId": "ST002",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-23",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "b5ee2570-ebfd-4854-abb2-0101fec14ac2",
+    "studentId": "ST002",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-24",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "371dd288-15ee-4096-b39c-5a51389943c8",
+    "studentId": "ST002",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-25",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "7d60e2a7-c0cc-46ad-b16b-e0b3f79d445f",
+    "studentId": "ST002",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-26",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "1d20c0aa-16fa-47be-9d3f-b53b15a16c1b",
+    "studentId": "ST002",
+    "subject": "Operating Systems",
+    "status": "absent",
+    "date": "2026-04-27",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "d1b0e9cb-af8a-4b0b-827f-dae87f2f52cc",
+    "studentId": "ST002",
+    "subject": "Operating Systems",
+    "status": "absent",
+    "date": "2026-04-28",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "bf911d35-d6ed-48a4-bece-93af26703396",
+    "studentId": "ST002",
+    "subject": "Operating Systems",
+    "status": "present",
+    "date": "2026-04-29",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "b0cd550c-fda5-46da-95f1-ca5cc0b3387b",
+    "studentId": "ST002",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-03-31",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "656d88dd-374d-414f-aa05-982554fb085b",
+    "studentId": "ST002",
+    "subject": "Computer Networks",
+    "status": "absent",
+    "date": "2026-04-01",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "cb0acd18-749a-4e17-ae8f-c50498c49f4c",
+    "studentId": "ST002",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-02",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "24f56bc2-28f7-4ea8-b325-6310ba642bd7",
+    "studentId": "ST002",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-03",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "77726eee-ea01-477a-a963-a03b4a5144bb",
+    "studentId": "ST002",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-04",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "b1413987-dfeb-4f3a-9aa7-5537e06230c1",
+    "studentId": "ST002",
+    "subject": "Computer Networks",
+    "status": "absent",
+    "date": "2026-04-05",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "8d8e86dc-2842-489f-9d05-ef5232abe6c8",
+    "studentId": "ST002",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-06",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "f42f722c-3f84-475b-8c8a-244b6a65b8af",
+    "studentId": "ST002",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-07",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "fe163a1d-adeb-414e-89c5-2ec5edf0d31a",
+    "studentId": "ST002",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-08",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "b8fade5e-d8d6-4a00-bf1b-e5d81f18a378",
+    "studentId": "ST002",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-09",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "c963eb20-8d58-40c4-991e-b24931a15fb9",
+    "studentId": "ST002",
+    "subject": "Computer Networks",
+    "status": "absent",
+    "date": "2026-04-10",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "5b9bed6c-1d3f-431a-8c7c-2451dd1b343c",
+    "studentId": "ST002",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-11",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "cd37e745-1dff-4feb-83dd-9f7d112500a2",
+    "studentId": "ST002",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-12",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "2bb6d02f-1460-436d-b2d0-aee2345bf764",
+    "studentId": "ST002",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-13",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "a995ca47-d597-4d97-9829-06a1a4363365",
+    "studentId": "ST002",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-14",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "0e9fd468-0c92-4d28-9d7c-889be0f18cb8",
+    "studentId": "ST002",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-15",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "acd357f1-cf55-43cc-ac90-4a238048c8ee",
+    "studentId": "ST002",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-16",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "a5544da5-60cb-413f-8d85-ef75016853d1",
+    "studentId": "ST002",
+    "subject": "Computer Networks",
+    "status": "absent",
+    "date": "2026-04-17",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "d42b9ad8-86c3-4f3a-8da1-e3d2ec4c1efa",
+    "studentId": "ST002",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-18",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "a039d0b4-3556-43a7-b479-ef9434cdcb97",
+    "studentId": "ST002",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-19",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "b298b5d9-984e-4518-af99-63e6af59af0f",
+    "studentId": "ST002",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-20",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "23f4aa25-6c5c-46fb-9ad3-c222381bd5d1",
+    "studentId": "ST002",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-21",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "ec9d6b84-7bf8-420a-9c75-f5dfe2a2188e",
+    "studentId": "ST002",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-22",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "1398ee51-620c-41c3-847e-a693a760dfdb",
+    "studentId": "ST002",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-23",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "adc2147f-21ae-4eca-b6f4-f3ab7c9e296c",
+    "studentId": "ST002",
+    "subject": "Computer Networks",
+    "status": "absent",
+    "date": "2026-04-24",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "55da030d-f22d-4345-9cd2-d0696055bada",
+    "studentId": "ST002",
+    "subject": "Computer Networks",
+    "status": "absent",
+    "date": "2026-04-25",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "49dae0c4-010c-43db-9a8e-16932573ba3a",
+    "studentId": "ST002",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-26",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "1355da86-369a-4e59-a7e0-3d661d52d67f",
+    "studentId": "ST002",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-27",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "692edbcb-88f4-48b5-9f61-86c80c1e82c3",
+    "studentId": "ST002",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-28",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "062519d9-afab-43d4-aa56-19e21b65cdc2",
+    "studentId": "ST002",
+    "subject": "Computer Networks",
+    "status": "present",
+    "date": "2026-04-29",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "90e9aa07-850f-40dd-85b7-c325c008fd6e",
+    "studentId": "ST002",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-03-31",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "c0b3adda-df1d-4c6e-b58a-9be6266291dd",
+    "studentId": "ST002",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-01",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "5dad9529-09c2-4d85-9d19-71f3017b6718",
+    "studentId": "ST002",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-02",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "d4463d58-d13c-4989-b70e-bb125c4bdbb7",
+    "studentId": "ST002",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-03",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "33cd650e-9cc1-4d1b-82d5-45b79cd4414e",
+    "studentId": "ST002",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-04",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "449536ac-48de-4f76-9719-455dfbe657a5",
+    "studentId": "ST002",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-05",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "3d133d6d-f3cb-4590-a033-6cb5198b75cf",
+    "studentId": "ST002",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-06",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "be8782ff-bd60-4a28-8e14-b68aa3108c53",
+    "studentId": "ST002",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-07",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "2f85606e-f09c-4dd5-96da-a4d24bf243d2",
+    "studentId": "ST002",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-08",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "a687ce9c-640b-49da-9a79-e2569faf2101",
+    "studentId": "ST002",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-09",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "a2c9c183-98d9-458b-836f-127be8f262c7",
+    "studentId": "ST002",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-10",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "fc88e333-44bb-4ed3-84ae-97d243cedc61",
+    "studentId": "ST002",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-11",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "18eb0401-0eda-4726-a3b7-bb7317d7b76d",
+    "studentId": "ST002",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-12",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "5ff14c30-2b79-4ac1-84c6-75dade4264f3",
+    "studentId": "ST002",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-13",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "6b871b4b-f9d2-4f35-8b24-89d594d6c58b",
+    "studentId": "ST002",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-14",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "ed83e86c-0110-4bca-8105-7ab3c20206c4",
+    "studentId": "ST002",
+    "subject": "Web Development",
+    "status": "absent",
+    "date": "2026-04-15",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "5c9a1206-af74-4aef-8745-b05eb67468eb",
+    "studentId": "ST002",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-16",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "cc8c3e21-59b4-485b-bc40-f643f69a87b6",
+    "studentId": "ST002",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-17",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "19c57e13-1d34-4836-846d-0809e2edca24",
+    "studentId": "ST002",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-18",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "19d3c579-93b5-4eeb-887c-1aed8823a78b",
+    "studentId": "ST002",
+    "subject": "Web Development",
+    "status": "absent",
+    "date": "2026-04-19",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "1d98b12c-e490-42b4-a266-443ed6d8ab57",
+    "studentId": "ST002",
+    "subject": "Web Development",
+    "status": "absent",
+    "date": "2026-04-20",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "9116abd7-ee97-4e50-a7c5-7aacbbff7850",
+    "studentId": "ST002",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-21",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "44926e3b-90c9-4fd4-91f7-b72aeebe588c",
+    "studentId": "ST002",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-22",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "8d5ef273-e89a-467c-9f26-310c433b35a6",
+    "studentId": "ST002",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-23",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "9b5c81d4-012b-4105-807c-1eae148d55d3",
+    "studentId": "ST002",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-24",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "2c2c581a-7294-4f81-99f8-504e7b7931a9",
+    "studentId": "ST002",
+    "subject": "Web Development",
+    "status": "absent",
+    "date": "2026-04-25",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "a5c62f64-1d06-49ec-aa7a-538efac85672",
+    "studentId": "ST002",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-26",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "981d7ba6-724b-4534-b476-7e044d66d948",
+    "studentId": "ST002",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-27",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "bddb072d-8a3c-4d94-a9c8-577bf7035d88",
+    "studentId": "ST002",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-28",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "931bd86d-767d-4b30-8124-991d760a5989",
+    "studentId": "ST002",
+    "subject": "Web Development",
+    "status": "present",
+    "date": "2026-04-29",
+    "markedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "createdAt": "2026-04-19T16:35:34.464Z",
+    "updatedAt": "2026-04-19T16:35:34.464Z"
+  },
+  {
+    "_id": "aca0af6a-860e-48de-b295-79d9219a0dec",
+    "studentId": "wcem2907",
+    "subject": "AI",
+    "status": "present",
+    "date": "2026-04-19",
+    "markedBy": "a1c579c8-ad15-4634-9589-a2cd75f673cf",
+    "createdAt": "2026-04-19T17:00:51.722Z",
+    "updatedAt": "2026-04-19T17:00:51.722Z"
+  }
+]

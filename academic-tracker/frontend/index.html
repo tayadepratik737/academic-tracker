@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Academic Progress Tracker</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- LOGIN PAGE -->
+<div id="loginPage" class="page active">
+  <div class="login-container">
+    <div class="login-card">
+      <div class="login-header">
+        <div class="logo">📚</div>
+        <h1>Academic Progress Tracker</h1>
+        <p class="tagline">Track Your Academic Journey</p>
+      </div>
+
+      <div class="tab-switcher">
+        <button class="tab-btn active" onclick="switchLoginTab('student')">Student Login</button>
+        <button class="tab-btn" onclick="switchLoginTab('teacher')">Teacher Login</button>
+      </div>
+
+      <div id="loginError" class="error-msg" style="display:none;"></div>
+
+      <form id="loginForm">
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" id="loginEmail" placeholder="Enter your email" required>
+        </div>
+        <div class="form-group">
+          <label>Password</label>
+          <input type="password" id="loginPassword" placeholder="Enter password" required>
+        </div>
+        <input type="hidden" id="loginRole" value="student">
+        <button type="submit" class="btn-primary">Login</button>
+      </form>
+
+      <div class="switch-form">
+        <p>Don't have an account? <a href="#" onclick="showSignupPage(); return false;">Sign Up</a></p>
+      </div>
+
+      <div class="demo-creds">
+        <p><strong>Demo Credentials:</strong></p>
+        <p id="demoCreds">Student: pratik@student.com / student123</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SIGNUP PAGE -->
+<div id="signupPage" class="page">
+  <div class="login-container">
+    <div class="login-card">
+      <div class="login-header">
+        <div class="logo">📚</div>
+        <h1>Create Account</h1>
+        <p class="tagline">Join Academic Progress Tracker</p>
+      </div>
+
+      <div class="tab-switcher">
+        <button class="tab-btn active" onclick="switchSignupTab('student')">Student Signup</button>
+        <button class="tab-btn" onclick="switchSignupTab('teacher')">Teacher Signup</button>
+      </div>
+
+      <div id="signupError" class="error-msg" style="display:none;"></div>
+      <div id="signupSuccess" class="success-msg" style="display:none;"></div>
+
+      <!-- STUDENT SIGNUP FORM -->
+      <form id="studentSignupForm" style="display:block;">
+        <div class="form-group">
+          <label>Full Name</label>
+          <input type="text" id="stuName" placeholder="Enter your full name" required>
+        </div>
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" id="stuEmail" placeholder="Enter your email" required>
+        </div>
+        <div class="form-group">
+          <label>Student ID</label>
+          <input type="text" id="stuStudentId" placeholder="e.g., ST001" required>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Division</label>
+            <input type="text" id="stuDivision" placeholder="e.g., A" required>
+          </div>
+          <div class="form-group">
+            <label>Semester</label>
+            <select id="stuSemester" required>
+              <option value="">Select</option>
+              <option value="1">Semester 1</option>
+              <option value="2">Semester 2</option>
+              <option value="3">Semester 3</option>
+              <option value="4">Semester 4</option>
+              <option value="5">Semester 5</option>
+              <option value="6">Semester 6</option>
+              <option value="7">Semester 7</option>
+              <option value="8">Semester 8</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Password</label>
+          <input type="password" id="stuPassword" placeholder="Min 6 characters" required minlength="6">
+        </div>
+        <div class="form-group">
+          <label>Confirm Password</label>
+          <input type="password" id="stuConfirmPassword" placeholder="Re-enter password" required>
+        </div>
+        <button type="submit" class="btn-primary">Create Student Account</button>
+      </form>
+
+      <!-- TEACHER SIGNUP FORM -->
+      <form id="teacherSignupForm" style="display:none;">
+        <div class="form-group">
+          <label>Full Name</label>
+          <input type="text" id="tchName" placeholder="Enter your full name" required>
+        </div>
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" id="tchEmail" placeholder="Enter your email" required>
+        </div>
+        <div class="form-group">
+          <label>Department</label>
+          <input type="text" id="tchDepartment" placeholder="e.g., Computer Science" value="Computer Science Engineering">
+        </div>
+        <div class="form-group">
+          <label>Password</label>
+          <input type="password" id="tchPassword" placeholder="Min 6 characters" required minlength="6">
+        </div>
+        <div class="form-group">
+          <label>Confirm Password</label>
+          <input type="password" id="tchConfirmPassword" placeholder="Re-enter password" required>
+        </div>
+        <button type="submit" class="btn-primary">Create Teacher Account</button>
+      </form>
+
+      <div class="switch-form">
+        <p>Already have an account? <a href="#" onclick="showLoginPage(); return false;">Login</a></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- STUDENT DASHBOARD -->
+<div id="studentDashboard" class="page">
+  <nav class="navbar">
+    <div class="nav-brand">📚 Academic Tracker</div>
+    <div class="nav-user">
+      <span id="studentName">Student</span>
+      <button onclick="logout()" class="btn-logout">Logout</button>
+    </div>
+  </nav>
+
+  <div id="approvalPending" class="approval-banner" style="display:none;">
+    ⏳ Your access is pending teacher approval. Please wait for approval to view your data.
+  </div>
+
+  <div class="dashboard" id="studentContent">
+    <div class="dash-header">
+      <h2>My Academic Performance</h2>
+      <p class="subtitle">View your marks, attendance, and progress</p>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-icon">📊</div>
+        <div class="stat-value" id="avgMarks">0%</div>
+        <div class="stat-label">Average Marks</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">✅</div>
+        <div class="stat-value" id="attendance">0%</div>
+        <div class="stat-label">Attendance</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">📝</div>
+        <div class="stat-value" id="totalExams">0</div>
+        <div class="stat-label">Total Exams</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">📚</div>
+        <div class="stat-value" id="subjects">0</div>
+        <div class="stat-label">Subjects</div>
+      </div>
+    </div>
+
+    <div class="chart-section">
+      <div class="chart-card">
+        <h3>Subject-wise Performance</h3>
+        <canvas id="subjectChart"></canvas>
+      </div>
+      <div class="chart-card">
+        <h3>Performance Trend</h3>
+        <canvas id="trendChart"></canvas>
+      </div>
+    </div>
+
+    <div class="table-section">
+      <h3>My Marks</h3>
+      <div class="table-container">
+        <table id="marksTable">
+          <thead>
+            <tr><th>Subject</th><th>Exam Type</th><th>Marks</th><th>Percentage</th><th>Date</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="table-section">
+      <h3>Attendance Records</h3>
+      <div class="chart-card" style="max-width:400px;margin:20px auto;">
+        <canvas id="attendancePie"></canvas>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- TEACHER DASHBOARD -->
+<div id="teacherDashboard" class="page">
+  <nav class="navbar">
+    <div class="nav-brand">📚 Academic Tracker - Teacher Portal</div>
+    <div class="nav-user">
+      <span id="teacherName">Teacher</span>
+      <button onclick="logout()" class="btn-logout">Logout</button>
+    </div>
+  </nav>
+
+  <div class="dashboard">
+    <div class="dash-header">
+      <h2>Teacher Dashboard</h2>
+      <div class="header-actions">
+        <button onclick="showSection('students')" class="btn-outline">Manage Students</button>
+        <button onclick="showSection('marks')" class="btn-outline">Manage Marks</button>
+        <button onclick="showSection('attendance')" class="btn-outline">Attendance</button>
+        <button onclick="showSection('approvals')" class="btn-outline">Approvals <span id="approvalCount" class="badge">0</span></button>
+      </div>
+    </div>
+
+    <!-- STUDENTS SECTION -->
+    <div id="studentsSection" class="section active">
+      <div class="section-header">
+        <h3>Students Management</h3>
+        <button onclick="openAddStudentModal()" class="btn-primary">+ Add Student</button>
+      </div>
+      <div class="table-container">
+        <table id="studentsTable">
+          <thead>
+            <tr><th>Student ID</th><th>Name</th><th>Division</th><th>Semester</th><th>Actions</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- MARKS SECTION -->
+    <div id="marksSection" class="section">
+      <div class="section-header">
+        <h3>Marks Management</h3>
+        <button onclick="openAddMarksModal()" class="btn-primary">+ Add Marks</button>
+      </div>
+      <div class="table-container">
+        <table id="teacherMarksTable">
+          <thead>
+            <tr><th>Student ID</th><th>Subject</th><th>Exam</th><th>Marks</th><th>%</th><th>Actions</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- ATTENDANCE SECTION -->
+    <div id="attendanceSection" class="section">
+      <div class="section-header">
+        <h3>Attendance Management</h3>
+        <button onclick="openMarkAttendanceModal()" class="btn-primary">+ Mark Attendance</button>
+      </div>
+      <div class="table-container">
+        <table id="attendanceTable">
+          <thead>
+            <tr><th>Student ID</th><th>Subject</th><th>Date</th><th>Status</th><th>Actions</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- APPROVALS SECTION -->
+    <div id="approvalsSection" class="section">
+      <h3>Student Access Approvals</h3>
+      <div class="table-container">
+        <table id="approvalsTable">
+          <thead>
+            <tr><th>Student Name</th><th>Email</th><th>Requested</th><th>Status</th><th>Actions</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- MODALS -->
+<div id="modal" class="modal" style="display:none;">
+  <div class="modal-content">
+    <span class="modal-close" onclick="closeModal()">&times;</span>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<div id="toast" class="toast"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

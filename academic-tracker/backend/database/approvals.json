@@ -1,0 +1,38 @@
+[
+  {
+    "_id": "d35516ef-6b92-4c50-94f6-182a0fd798a1",
+    "studentId": "783c6716-7fec-42cb-958f-bc8f70773679",
+    "studentName": "Pratik Desai",
+    "studentEmail": "pratik@student.com",
+    "status": "approved",
+    "requestedAt": "2026-04-19T16:35:34.453Z",
+    "approvedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "approvedAt": "2026-04-19T16:35:34.453Z",
+    "createdAt": "2026-04-19T16:35:34.454Z",
+    "updatedAt": "2026-04-19T16:35:34.454Z"
+  },
+  {
+    "_id": "9c175632-ceaf-4999-a019-650ccb6fde7c",
+    "studentId": "749e36d6-ad74-41e2-a090-a5ae1456ddcb",
+    "studentName": "Sneha Sharma",
+    "studentEmail": "sneha@student.com",
+    "status": "approved",
+    "requestedAt": "2026-04-19T16:35:34.453Z",
+    "approvedBy": "0572d187-fc99-4c39-b860-da7ebcedd6e5",
+    "approvedAt": "2026-04-19T16:35:34.453Z",
+    "createdAt": "2026-04-19T16:35:34.454Z",
+    "updatedAt": "2026-04-19T16:35:34.454Z"
+  },
+  {
+    "_id": "984938ac-2a82-41b3-9d18-39ff6ca2180c",
+    "studentId": "bb9d163c-2063-43b6-be38-b47d4dd523cb",
+    "studentName": "Pratik",
+    "studentEmail": "pratiktayade822@gmail.com",
+    "status": "approved",
+    "requestedAt": "2026-04-19T16:37:26.103Z",
+    "createdAt": "2026-04-19T16:37:26.103Z",
+    "updatedAt": "2026-04-19T16:41:35.495Z",
+    "approvedBy": "a1c579c8-ad15-4634-9589-a2cd75f673cf",
+    "approvedAt": "2026-04-19T16:41:35.494Z"
+  }
+]
